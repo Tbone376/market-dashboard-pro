@@ -1,6 +1,6 @@
 {
-  "date": "Fri, Nov 27, 2026",
-  "generated_at": "2026-11-27T15:59:54.507294-05:00",
+  "date": "Mon, Nov 30, 2026",
+  "generated_at": "2026-11-30T20:42:30.689148-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,73 +36,73 @@
   },
   "gappers": [
     {
-      "symbol": "GUNN",
-      "gap_pct": 23.9,
-      "price": 6.38,
-      "market_cap": 3286043392,
+      "symbol": "SMMT",
+      "gap_pct": 92.0,
+      "price": 20.41,
+      "market_cap": 16323181568,
       "catalyst": ""
     },
     {
-      "symbol": "XP",
-      "gap_pct": 18.1,
-      "price": 16.99,
-      "market_cap": 8423278592,
+      "symbol": "NLST",
+      "gap_pct": 33.4,
+      "price": 5.55,
+      "market_cap": 2153630976,
       "catalyst": ""
     },
     {
-      "symbol": "VERA",
-      "gap_pct": 16.1,
-      "price": 34.26,
-      "market_cap": 2476955648,
+      "symbol": "LIND",
+      "gap_pct": 24.8,
+      "price": 40.56,
+      "market_cap": 2661638656,
       "catalyst": ""
     },
     {
-      "symbol": "SNDK",
-      "gap_pct": 16.0,
-      "price": 85.36,
-      "market_cap": 97166557184,
+      "symbol": "BE",
+      "gap_pct": 18.0,
+      "price": 192.42,
+      "market_cap": 56890261504,
       "catalyst": ""
     },
     {
-      "symbol": "AYA",
-      "gap_pct": 15.0,
-      "price": 22.84,
-      "market_cap": 3293422080,
+      "symbol": "ANT",
+      "gap_pct": 15.9,
+      "price": 106.45,
+      "market_cap": 1422879096832,
       "catalyst": ""
     },
     {
-      "symbol": "COHR",
-      "gap_pct": 14.1,
-      "price": 223.79,
-      "market_cap": 44077379584,
+      "symbol": "VSAT",
+      "gap_pct": 14.3,
+      "price": 73.82,
+      "market_cap": 10274974720,
       "catalyst": ""
     },
     {
-      "symbol": "AXTI",
-      "gap_pct": 13.7,
-      "price": 36.37,
-      "market_cap": 2390321920,
+      "symbol": "NET",
+      "gap_pct": 11.8,
+      "price": 331.75,
+      "market_cap": 118896631808,
       "catalyst": ""
     },
     {
-      "symbol": "ELPC",
-      "gap_pct": 13.4,
-      "price": 11.71,
-      "market_cap": 8693534720,
+      "symbol": "CIFR",
+      "gap_pct": 11.3,
+      "price": 6.32,
+      "market_cap": 2884227584,
       "catalyst": ""
     },
     {
-      "symbol": "SA",
-      "gap_pct": 13.3,
-      "price": 21.52,
-      "market_cap": 2325878528,
+      "symbol": "KRSA",
+      "gap_pct": 10.6,
+      "price": 44.66,
+      "market_cap": 2033877120,
       "catalyst": ""
     },
     {
-      "symbol": "SKE",
-      "gap_pct": 12.4,
-      "price": 29.14,
-      "market_cap": 3661267456,
+      "symbol": "WULF",
+      "gap_pct": 10.6,
+      "price": 11.91,
+      "market_cap": 5973122048,
       "catalyst": ""
     }
   ],
@@ -110,24 +110,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "Fidelity Counted 654,000 401(k) Millionaires in the Third Quarter of 2025, Up From 544,000 a Year Earlier",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/fidelity-counted-654-000-401-190316254.html"
+      "text": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  \u2014 ANT, NVDA, HOOD, BE In Focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-gain-ai-234926197.html"
     },
     {
-      "text": "I Tested More Than 100 Trading Strategies With AI. Most Of Them Failed, And The Reasons Why Were More Interesting Than The Winners",
-      "url": "https://finance.yahoo.com/markets/options/articles/tested-more-100-trading-strategies-171507159.html"
+      "text": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027\u2014But How Reliable Are His Calls?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-sees-potential-p500-220006902.html"
     },
     {
-      "text": "SoFi\u2019s 500-Stock ETF Doesn\u2019t Weight Strictly by Size. SFY Tilts America\u2019s Biggest Companies Toward Growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-500-stock-etf-doesn-153240789.html"
+      "text": "U.S. Stock Futures Build on Last Week\u2019s Tech Recovery; All Eyes on Huang\u2019s Congressional Hearings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html"
     },
     {
-      "text": "Stock Market Today: Markets Off to a Strong Black Friday Start",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-markets-off-150313752.html"
+      "text": "Costco Just Paid Another Special Dividend. Here\u2019s What a $1,000 Investment 20 Years Ago Would Be Worth",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-just-paid-another-special-184702485.html"
     },
     {
-      "text": "The Nasdaq Needs Two Huge Days to Dodge Its Worst November Since 2008",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-needs-two-huge-days-145233273.html"
+      "text": "Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-sees-bull-run-160308794.html"
     }
   ]
 }
