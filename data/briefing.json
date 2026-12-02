@@ -1,6 +1,6 @@
 {
-  "date": "Mon, Nov 30, 2026",
-  "generated_at": "2026-11-30T20:42:30.689148-05:00",
+  "date": "Wed, Dec 2, 2026",
+  "generated_at": "2026-12-02T05:37:18.248557-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,73 +36,73 @@
   },
   "gappers": [
     {
-      "symbol": "SMMT",
-      "gap_pct": 92.0,
-      "price": 20.41,
-      "market_cap": 16323181568,
-      "catalyst": ""
-    },
-    {
-      "symbol": "NLST",
-      "gap_pct": 33.4,
-      "price": 5.55,
-      "market_cap": 2153630976,
-      "catalyst": ""
-    },
-    {
-      "symbol": "LIND",
-      "gap_pct": 24.8,
-      "price": 40.56,
-      "market_cap": 2661638656,
-      "catalyst": ""
-    },
-    {
       "symbol": "BE",
-      "gap_pct": 18.0,
-      "price": 192.42,
-      "market_cap": 56890261504,
+      "gap_pct": 18.1,
+      "price": 227.22,
+      "market_cap": 67179118592,
       "catalyst": ""
     },
     {
-      "symbol": "ANT",
-      "gap_pct": 15.9,
-      "price": 106.45,
-      "market_cap": 1422879096832,
+      "symbol": "FRVO",
+      "gap_pct": 17.7,
+      "price": 11.97,
+      "market_cap": 3531399936,
       "catalyst": ""
     },
     {
-      "symbol": "VSAT",
-      "gap_pct": 14.3,
-      "price": 73.82,
-      "market_cap": 10274974720,
+      "symbol": "CBRS",
+      "gap_pct": 17.3,
+      "price": 116.77,
+      "market_cap": 28375500800,
       "catalyst": ""
     },
     {
-      "symbol": "NET",
+      "symbol": "HUT",
+      "gap_pct": 15.2,
+      "price": 64.92,
+      "market_cap": 7792837632,
+      "catalyst": ""
+    },
+    {
+      "symbol": "SMMT",
+      "gap_pct": 15.0,
+      "price": 23.48,
+      "market_cap": 18778456064,
+      "catalyst": ""
+    },
+    {
+      "symbol": "SLS",
+      "gap_pct": 14.4,
+      "price": 16.65,
+      "market_cap": 3615187456,
+      "catalyst": ""
+    },
+    {
+      "symbol": "MTZ",
+      "gap_pct": 14.0,
+      "price": 181.93,
+      "market_cap": 14609878016,
+      "catalyst": ""
+    },
+    {
+      "symbol": "PS",
+      "gap_pct": 12.5,
+      "price": 36.18,
+      "market_cap": 14472000512,
+      "catalyst": ""
+    },
+    {
+      "symbol": "PRIM",
+      "gap_pct": 12.0,
+      "price": 66.51,
+      "market_cap": 3493684224,
+      "catalyst": ""
+    },
+    {
+      "symbol": "OUST",
       "gap_pct": 11.8,
-      "price": 331.75,
-      "market_cap": 118896631808,
-      "catalyst": ""
-    },
-    {
-      "symbol": "CIFR",
-      "gap_pct": 11.3,
-      "price": 6.32,
-      "market_cap": 2884227584,
-      "catalyst": ""
-    },
-    {
-      "symbol": "KRSA",
-      "gap_pct": 10.6,
-      "price": 44.66,
-      "market_cap": 2033877120,
-      "catalyst": ""
-    },
-    {
-      "symbol": "WULF",
-      "gap_pct": 10.6,
-      "price": 11.91,
-      "market_cap": 5973122048,
+      "price": 33.04,
+      "market_cap": 2411826432,
       "catalyst": ""
     }
   ],
@@ -110,24 +110,20 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month  \u2014 ANT, NVDA, HOOD, BE In Focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-gain-ai-234926197.html"
+      "text": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html"
     },
     {
-      "text": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027\u2014But How Reliable Are His Calls?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-sees-potential-p500-220006902.html"
+      "text": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-gain-support-225447387.html"
     },
     {
-      "text": "U.S. Stock Futures Build on Last Week\u2019s Tech Recovery; All Eyes on Huang\u2019s Congressional Hearings",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html"
+      "text": "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/official-p-500-just-had-214204555.html"
     },
     {
-      "text": "Costco Just Paid Another Special Dividend. Here\u2019s What a $1,000 Investment 20 Years Ago Would Be Worth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-just-paid-another-special-184702485.html"
-    },
-    {
-      "text": "Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-sees-bull-run-160308794.html"
+      "text": "Two 62-Year-Olds Will Retire With $800,000 Each. One Will Collect About $2,100 a Month and the Other More Than Twice That. Three Funds Explain the Gap",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/two-62-olds-retire-800-203337415.html"
     }
   ]
 }
