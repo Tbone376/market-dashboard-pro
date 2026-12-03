@@ -1,6 +1,6 @@
 {
-  "date": "Wed, Dec 2, 2026",
-  "generated_at": "2026-12-02T05:37:18.248557-05:00",
+  "date": "Thu, Dec 3, 2026",
+  "generated_at": "2026-12-03T09:55:32.425588-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,73 +36,73 @@
   },
   "gappers": [
     {
-      "symbol": "BE",
-      "gap_pct": 18.1,
-      "price": 227.22,
-      "market_cap": 67179118592,
+      "symbol": "NTSK",
+      "gap_pct": 29.4,
+      "price": 36.65,
+      "market_cap": 14974741504,
       "catalyst": ""
     },
     {
-      "symbol": "FRVO",
-      "gap_pct": 17.7,
-      "price": 11.97,
-      "market_cap": 3531399936,
+      "symbol": "LSCC",
+      "gap_pct": 20.4,
+      "price": 146.79,
+      "market_cap": 20877309952,
       "catalyst": ""
     },
     {
-      "symbol": "CBRS",
-      "gap_pct": 17.3,
-      "price": 116.77,
-      "market_cap": 28375500800,
-      "catalyst": ""
-    },
-    {
-      "symbol": "HUT",
-      "gap_pct": 15.2,
-      "price": 64.92,
-      "market_cap": 7792837632,
-      "catalyst": ""
-    },
-    {
-      "symbol": "SMMT",
-      "gap_pct": 15.0,
-      "price": 23.48,
-      "market_cap": 18778456064,
-      "catalyst": ""
-    },
-    {
-      "symbol": "SLS",
-      "gap_pct": 14.4,
-      "price": 16.65,
-      "market_cap": 3615187456,
-      "catalyst": ""
-    },
-    {
-      "symbol": "MTZ",
+      "symbol": "PANW",
       "gap_pct": 14.0,
-      "price": 181.93,
-      "market_cap": 14609878016,
+      "price": 461.11,
+      "market_cap": 378571292672,
       "catalyst": ""
     },
     {
-      "symbol": "PS",
-      "gap_pct": 12.5,
-      "price": 36.18,
-      "market_cap": 14472000512,
+      "symbol": "FFIV",
+      "gap_pct": 13.6,
+      "price": 376.77,
+      "market_cap": 21451808768,
       "catalyst": ""
     },
     {
-      "symbol": "PRIM",
-      "gap_pct": 12.0,
-      "price": 66.51,
-      "market_cap": 3493684224,
+      "symbol": "ZS",
+      "gap_pct": 12.9,
+      "price": 299.18,
+      "market_cap": 49103937536,
       "catalyst": ""
     },
     {
-      "symbol": "OUST",
-      "gap_pct": 11.8,
-      "price": 33.04,
-      "market_cap": 2411826432,
+      "symbol": "NET",
+      "gap_pct": 12.9,
+      "price": 372.45,
+      "market_cap": 133483159552,
+      "catalyst": ""
+    },
+    {
+      "symbol": "BIIB",
+      "gap_pct": 12.8,
+      "price": 292.83,
+      "market_cap": 43286196224,
+      "catalyst": ""
+    },
+    {
+      "symbol": "CRWD",
+      "gap_pct": 12.4,
+      "price": 269.0,
+      "market_cap": 277235630080,
+      "catalyst": ""
+    },
+    {
+      "symbol": "OKTA",
+      "gap_pct": 11.7,
+      "price": 234.94,
+      "market_cap": 41107091456,
+      "catalyst": ""
+    },
+    {
+      "symbol": "QNT",
+      "gap_pct": 11.6,
+      "price": 49.09,
+      "market_cap": 13152267264,
       "catalyst": ""
     }
   ],
@@ -110,20 +110,24 @@
   "econ_events": [],
   "headlines": [
     {
+      "text": "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-isn-t-nasdaq-actually-143107831.html"
+    },
+    {
+      "text": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html"
+    },
+    {
+      "text": "Realty Income Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $10,000 Has Grown in 10 Years",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/realty-income-one-highest-yielding-130510329.html"
+    },
+    {
+      "text": "Trump\u2019s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-team-weighing-investor-tax-121229016.html"
+    },
+    {
       "text": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html"
-    },
-    {
-      "text": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-gain-support-225447387.html"
-    },
-    {
-      "text": "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/official-p-500-just-had-214204555.html"
-    },
-    {
-      "text": "Two 62-Year-Olds Will Retire With $800,000 Each. One Will Collect About $2,100 a Month and the Other More Than Twice That. Three Funds Explain the Gap",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-62-olds-retire-800-203337415.html"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html"
     }
   ]
 }
