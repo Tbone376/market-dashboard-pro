@@ -1,6 +1,6 @@
 {
-  "date": "Thu, Dec 3, 2026",
-  "generated_at": "2026-12-03T09:55:32.425588-05:00",
+  "date": "Fri, Dec 4, 2026",
+  "generated_at": "2026-12-04T15:38:31.678995-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,73 +36,24 @@
   },
   "gappers": [
     {
-      "symbol": "NTSK",
-      "gap_pct": 29.4,
-      "price": 36.65,
-      "market_cap": 14974741504,
+      "symbol": "ATRC",
+      "gap_pct": 23.6,
+      "price": 65.89,
+      "market_cap": 3355014912,
       "catalyst": ""
     },
     {
-      "symbol": "LSCC",
-      "gap_pct": 20.4,
-      "price": 146.79,
-      "market_cap": 20877309952,
+      "symbol": "S",
+      "gap_pct": 20.9,
+      "price": 32.14,
+      "market_cap": 11185498112,
       "catalyst": ""
     },
     {
-      "symbol": "PANW",
-      "gap_pct": 14.0,
-      "price": 461.11,
-      "market_cap": 378571292672,
-      "catalyst": ""
-    },
-    {
-      "symbol": "FFIV",
-      "gap_pct": 13.6,
-      "price": 376.77,
-      "market_cap": 21451808768,
-      "catalyst": ""
-    },
-    {
-      "symbol": "ZS",
-      "gap_pct": 12.9,
-      "price": 299.18,
-      "market_cap": 49103937536,
-      "catalyst": ""
-    },
-    {
-      "symbol": "NET",
-      "gap_pct": 12.9,
-      "price": 372.45,
-      "market_cap": 133483159552,
-      "catalyst": ""
-    },
-    {
-      "symbol": "BIIB",
-      "gap_pct": 12.8,
-      "price": 292.83,
-      "market_cap": 43286196224,
-      "catalyst": ""
-    },
-    {
-      "symbol": "CRWD",
-      "gap_pct": 12.4,
-      "price": 269.0,
-      "market_cap": 277235630080,
-      "catalyst": ""
-    },
-    {
-      "symbol": "OKTA",
-      "gap_pct": 11.7,
-      "price": 234.94,
-      "market_cap": 41107091456,
-      "catalyst": ""
-    },
-    {
-      "symbol": "QNT",
-      "gap_pct": 11.6,
-      "price": 49.09,
-      "market_cap": 13152267264,
+      "symbol": "DOCU",
+      "gap_pct": 14.8,
+      "price": 88.04,
+      "market_cap": 16454891520,
       "catalyst": ""
     }
   ],
@@ -110,24 +61,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-isn-t-nasdaq-actually-143107831.html"
+      "text": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/63-moves-800-000-401-200256398.html"
     },
     {
-      "text": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html"
+      "text": "Caterpillar Turned $1,000 Into $7,725 in 10 Years. Now It\u2019s Cashing In on the AI Boom",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-turned-1-000-7-184710372.html"
     },
     {
-      "text": "Realty Income Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $10,000 Has Grown in 10 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/realty-income-one-highest-yielding-130510329.html"
+      "text": "Kevin Hassett Says November Jobs Report Doesn\u2019t Signal Weakness: It\u2019s 'What Full Employment Looks Like'",
+      "url": "https://finance.yahoo.com/economy/articles/kevin-hassett-says-november-jobs-163449082.html"
     },
     {
-      "text": "Trump\u2019s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-team-weighing-investor-tax-121229016.html"
+      "text": "S&P 500 Crashes: How Long Until Your Savings Recover?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-crashes-long-until-152530795.html"
     },
     {
-      "text": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-061428524.html"
+      "text": "Factories Fell To 8% Of US Jobs. Offices Next?",
+      "url": "https://finance.yahoo.com/economy/articles/factories-fell-8-us-jobs-150311063.html"
     }
   ]
 }
