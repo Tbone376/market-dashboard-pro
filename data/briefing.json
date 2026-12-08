@@ -1,6 +1,6 @@
 {
-  "date": "Fri, Dec 4, 2026",
-  "generated_at": "2026-12-04T15:38:31.678995-05:00",
+  "date": "Mon, Dec 7, 2026",
+  "generated_at": "2026-12-07T20:45:29.107349-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,24 +36,31 @@
   },
   "gappers": [
     {
-      "symbol": "ATRC",
-      "gap_pct": 23.6,
-      "price": 65.89,
-      "market_cap": 3355014912,
+      "symbol": "AGXI",
+      "gap_pct": 480.9,
+      "price": 130.0,
+      "market_cap": 4236155136,
       "catalyst": ""
     },
     {
-      "symbol": "S",
-      "gap_pct": 20.9,
-      "price": 32.14,
-      "market_cap": 11185498112,
+      "symbol": "MOD",
+      "gap_pct": 32.6,
+      "price": 189.06,
+      "market_cap": 10057409536,
       "catalyst": ""
     },
     {
-      "symbol": "DOCU",
-      "gap_pct": 14.8,
-      "price": 88.04,
-      "market_cap": 16454891520,
+      "symbol": "BLSH",
+      "gap_pct": 14.2,
+      "price": 19.98,
+      "market_cap": 3029934080,
+      "catalyst": ""
+    },
+    {
+      "symbol": "MMSI",
+      "gap_pct": 10.0,
+      "price": 91.09,
+      "market_cap": 5457660928,
       "catalyst": ""
     }
   ],
@@ -61,24 +68,20 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/63-moves-800-000-401-200256398.html"
+      "text": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-lower-001714267.html"
     },
     {
-      "text": "Caterpillar Turned $1,000 Into $7,725 in 10 Years. Now It\u2019s Cashing In on the AI Boom",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-turned-1-000-7-184710372.html"
+      "text": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html"
     },
     {
-      "text": "Kevin Hassett Says November Jobs Report Doesn\u2019t Signal Weakness: It\u2019s 'What Full Employment Looks Like'",
-      "url": "https://finance.yahoo.com/economy/articles/kevin-hassett-says-november-jobs-163449082.html"
+      "text": "Cisco Has Raised Its Dividend 62% Since 2017. Here\u2019s What $1,000 Invested Then Would Be Worth Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-raised-dividend-62-since-184715446.html"
     },
     {
-      "text": "S&P 500 Crashes: How Long Until Your Savings Recover?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-crashes-long-until-152530795.html"
-    },
-    {
-      "text": "Factories Fell To 8% Of US Jobs. Offices Next?",
-      "url": "https://finance.yahoo.com/economy/articles/factories-fell-8-us-jobs-150311063.html"
+      "text": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dias-smaller-fall-worth-120-182807944.html"
     }
   ]
 }
