@@ -1,6 +1,6 @@
 {
-  "date": "Mon, Dec 7, 2026",
-  "generated_at": "2026-12-07T20:45:29.107349-05:00",
+  "date": "Tue, Dec 8, 2026",
+  "generated_at": "2026-12-08T18:26:04.402902-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,31 +36,52 @@
   },
   "gappers": [
     {
-      "symbol": "AGXI",
-      "gap_pct": 480.9,
-      "price": 130.0,
-      "market_cap": 4236155136,
+      "symbol": "FRHC",
+      "gap_pct": 20.7,
+      "price": 172.6,
+      "market_cap": 11012707328,
       "catalyst": ""
     },
     {
-      "symbol": "MOD",
-      "gap_pct": 32.6,
-      "price": 189.06,
-      "market_cap": 10057409536,
+      "symbol": "MANU",
+      "gap_pct": 13.9,
+      "price": 24.26,
+      "market_cap": 4184641280,
       "catalyst": ""
     },
     {
-      "symbol": "BLSH",
-      "gap_pct": 14.2,
-      "price": 19.98,
-      "market_cap": 3029934080,
+      "symbol": "UNFI",
+      "gap_pct": 13.9,
+      "price": 55.39,
+      "market_cap": 3326343936,
       "catalyst": ""
     },
     {
-      "symbol": "MMSI",
-      "gap_pct": 10.0,
-      "price": 91.09,
-      "market_cap": 5457660928,
+      "symbol": "WLY",
+      "gap_pct": 13.3,
+      "price": 53.32,
+      "market_cap": 2702467072,
+      "catalyst": ""
+    },
+    {
+      "symbol": "CHTR",
+      "gap_pct": 11.5,
+      "price": 178.39,
+      "market_cap": 31941005312,
+      "catalyst": ""
+    },
+    {
+      "symbol": "APP",
+      "gap_pct": 11.4,
+      "price": 433.38,
+      "market_cap": 143588360192,
+      "catalyst": ""
+    },
+    {
+      "symbol": "SAIL",
+      "gap_pct": 11.1,
+      "price": 26.19,
+      "market_cap": 14952175616,
       "catalyst": ""
     }
   ],
@@ -68,20 +89,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-lower-001714267.html"
+      "text": "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday\u2019s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
+      "url": "https://finance.yahoo.com/markets/options/articles/hits-sell-900-000-401-220504412.html"
     },
     {
-      "text": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html"
+      "text": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-now-trades-almost-200501272.html"
     },
     {
-      "text": "Cisco Has Raised Its Dividend 62% Since 2017. Here\u2019s What $1,000 Invested Then Would Be Worth Today",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-raised-dividend-62-since-184715446.html"
+      "text": "Norfolk Southern Has Paid Dividends Since 1982. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/norfolk-southern-paid-dividends-since-191732627.html"
     },
     {
-      "text": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dias-smaller-fall-worth-120-182807944.html"
+      "text": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-bought-coca-cola-181717758.html"
+    },
+    {
+      "text": "Is $2 Million Enough To Retire At 60? Timing Decides",
+      "url": "https://finance.yahoo.com/markets/articles/2-million-enough-retire-60-175122334.html"
     }
   ]
 }
