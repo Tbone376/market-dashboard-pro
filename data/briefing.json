@@ -1,6 +1,6 @@
 {
-  "date": "Fri, Dec 11, 2026",
-  "generated_at": "2026-12-11T00:41:46.040734-05:00",
+  "date": "Tue, Dec 15, 2026",
+  "generated_at": "2026-12-15T04:56:38.110740-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,10 +36,45 @@
   },
   "gappers": [
     {
-      "symbol": "VKTX",
-      "gap_pct": 15.6,
-      "price": 40.39,
-      "market_cap": 5150621184,
+      "symbol": "BRVE",
+      "gap_pct": 24.4,
+      "price": 34.26,
+      "market_cap": 2811776256,
+      "catalyst": ""
+    },
+    {
+      "symbol": "IQMX",
+      "gap_pct": 20.2,
+      "price": 11.25,
+      "market_cap": 2256383232,
+      "catalyst": ""
+    },
+    {
+      "symbol": "ORKA",
+      "gap_pct": 16.3,
+      "price": 109.37,
+      "market_cap": 7417731584,
+      "catalyst": ""
+    },
+    {
+      "symbol": "MAAS",
+      "gap_pct": 12.9,
+      "price": 17.13,
+      "market_cap": 7575234560,
+      "catalyst": ""
+    },
+    {
+      "symbol": "PRM",
+      "gap_pct": 11.5,
+      "price": 31.5,
+      "market_cap": 5160390656,
+      "catalyst": ""
+    },
+    {
+      "symbol": "XE",
+      "gap_pct": 10.3,
+      "price": 8.57,
+      "market_cap": 3482557440,
       "catalyst": ""
     }
   ],
@@ -47,24 +82,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes \u2014 NVDA, AFRM, HIMS, CAT In Focus",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-dip-001225609.html"
+      "text": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/64-old-retiree-went-2008-042300909.html"
     },
     {
-      "text": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
-      "url": "https://finance.yahoo.com/economy/policy/articles/jim-cramer-says-wall-street-220702250.html"
+      "text": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-warns-ai-data-000728162.html"
     },
     {
-      "text": "Two Years From Retirement, He Rolls $500,000 of His 401(k) Into Farmland to Ride Out the Next Stock Slump. The Fund Locks Up Every Dollar for 10 Years",
-      "url": "https://finance.yahoo.com/markets/options/articles/two-years-retirement-rolls-500-214028548.html"
+      "text": "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: \u2018It\u2019s Just Lazy\u2019",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-blunt-message-buy-220702397.html"
     },
     {
-      "text": "Fed Day: Higher Rates, Same AI Habit",
-      "url": "https://finance.yahoo.com/economy/policy/articles/fed-day-higher-rates-same-203317336.html"
+      "text": "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-sounds-recession-alarm-190005802.html"
     },
     {
-      "text": "A Government Shutdown Could Start Friday Night. Here\u2019s What It Means for Your Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/government-shutdown-could-start-friday-194347540.html"
+      "text": "Fastenal More Than Tripled Its Regular Dividend. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fastenal-more-tripled-regular-dividend-181734958.html"
     }
   ]
 }
