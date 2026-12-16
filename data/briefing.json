@@ -1,6 +1,6 @@
 {
-  "date": "Tue, Dec 15, 2026",
-  "generated_at": "2026-12-15T04:56:38.110740-05:00",
+  "date": "Wed, Dec 16, 2026",
+  "generated_at": "2026-12-16T00:49:33.763479-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,45 +36,24 @@
   },
   "gappers": [
     {
-      "symbol": "BRVE",
-      "gap_pct": 24.4,
-      "price": 34.26,
-      "market_cap": 2811776256,
+      "symbol": "RLAY",
+      "gap_pct": 16.5,
+      "price": 22.81,
+      "market_cap": 5040085504,
       "catalyst": ""
     },
     {
-      "symbol": "IQMX",
-      "gap_pct": 20.2,
-      "price": 11.25,
-      "market_cap": 2256383232,
+      "symbol": "MANE",
+      "gap_pct": 14.3,
+      "price": 147.17,
+      "market_cap": 6209907712,
       "catalyst": ""
     },
     {
-      "symbol": "ORKA",
-      "gap_pct": 16.3,
-      "price": 109.37,
-      "market_cap": 7417731584,
-      "catalyst": ""
-    },
-    {
-      "symbol": "MAAS",
-      "gap_pct": 12.9,
-      "price": 17.13,
-      "market_cap": 7575234560,
-      "catalyst": ""
-    },
-    {
-      "symbol": "PRM",
-      "gap_pct": 11.5,
-      "price": 31.5,
-      "market_cap": 5160390656,
-      "catalyst": ""
-    },
-    {
-      "symbol": "XE",
+      "symbol": "NET",
       "gap_pct": 10.3,
-      "price": 8.57,
-      "market_cap": 3482557440,
+      "price": 343.54,
+      "market_cap": 123122081792,
       "catalyst": ""
     }
   ],
@@ -82,24 +61,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/64-old-retiree-went-2008-042300909.html"
+      "text": "Tom Sosnoff Says 20 Years of Stock Market Gains May Have 'Messed Everybody Up,' Questions Whether Investors Have Forgotten How Markets Fall",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tom-sosnoff-says-20-years-023004731.html"
     },
     {
-      "text": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-      "url": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-warns-ai-data-000728162.html"
+      "text": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two \u201cTimes You Wanted To Be Buying The Market Hand Over Fist.\u201d",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/unusual-market-signal-recently-flashed-003702672.html"
     },
     {
-      "text": "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: \u2018It\u2019s Just Lazy\u2019",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-blunt-message-buy-220702397.html"
+      "text": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can\u2019t",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wsj-found-55-old-80-211946641.html"
     },
     {
-      "text": "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-sounds-recession-alarm-190005802.html"
+      "text": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wsj-says-retirees-60-stocks-184139281.html"
     },
     {
-      "text": "Fastenal More Than Tripled Its Regular Dividend. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fastenal-more-tripled-regular-dividend-181734958.html"
+      "text": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/etf-crushing-p-500-nearly-164831942.html"
     }
   ]
 }
