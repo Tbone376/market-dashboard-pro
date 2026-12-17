@@ -1,6 +1,6 @@
 {
-  "date": "Wed, Dec 16, 2026",
-  "generated_at": "2026-12-16T15:57:19.886951-05:00",
+  "date": "Thu, Dec 17, 2026",
+  "generated_at": "2026-12-17T12:51:02.710583-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,73 +36,73 @@
   },
   "gappers": [
     {
-      "symbol": "ALKS",
-      "gap_pct": 27.6,
-      "price": 68.14,
-      "market_cap": 11450486784,
+      "symbol": "AGLT",
+      "gap_pct": 22.4,
+      "price": 12.58,
+      "market_cap": 3045490688,
       "catalyst": ""
     },
     {
-      "symbol": "XENE",
-      "gap_pct": 24.9,
-      "price": 52.87,
-      "market_cap": 5196314112,
+      "symbol": "MRNA",
+      "gap_pct": 21.2,
+      "price": 267.68,
+      "market_cap": 108306907136,
       "catalyst": ""
     },
     {
-      "symbol": "FRVO",
-      "gap_pct": 23.2,
-      "price": 16.64,
-      "market_cap": 4907672064,
+      "symbol": "KMX",
+      "gap_pct": 15.2,
+      "price": 56.92,
+      "market_cap": 8079384064,
       "catalyst": ""
     },
     {
-      "symbol": "JBL",
-      "gap_pct": 20.5,
-      "price": 286.33,
-      "market_cap": 29389412352,
+      "symbol": "BMNR",
+      "gap_pct": 14.9,
+      "price": 12.24,
+      "market_cap": 7670892544,
       "catalyst": ""
     },
     {
-      "symbol": "CBRS",
-      "gap_pct": 17.9,
-      "price": 128.45,
-      "market_cap": 31213780992,
+      "symbol": "ALAB",
+      "gap_pct": 13.9,
+      "price": 236.32,
+      "market_cap": 41304502272,
       "catalyst": ""
     },
     {
-      "symbol": "TXG",
-      "gap_pct": 17.8,
-      "price": 71.89,
-      "market_cap": 9455335424,
+      "symbol": "SITM",
+      "gap_pct": 13.5,
+      "price": 176.19,
+      "market_cap": 15967958016,
       "catalyst": ""
     },
     {
-      "symbol": "WOR",
-      "gap_pct": 17.4,
-      "price": 63.77,
-      "market_cap": 3141291776,
+      "symbol": "CRDO",
+      "gap_pct": 13.0,
+      "price": 104.65,
+      "market_cap": 19788134400,
       "catalyst": ""
     },
     {
-      "symbol": "EXK",
-      "gap_pct": 16.6,
-      "price": 7.82,
-      "market_cap": 2315016192,
+      "symbol": "PENG",
+      "gap_pct": 12.3,
+      "price": 42.6,
+      "market_cap": 2582268672,
       "catalyst": ""
     },
     {
-      "symbol": "ORKA",
-      "gap_pct": 15.7,
-      "price": 121.83,
-      "market_cap": 8440509440,
+      "symbol": "ARM",
+      "gap_pct": 11.8,
+      "price": 191.02,
+      "market_cap": 204391399424,
       "catalyst": ""
     },
     {
-      "symbol": "CRWV",
-      "gap_pct": 15.1,
-      "price": 47.45,
-      "market_cap": 26720315392,
+      "symbol": "ASTS",
+      "gap_pct": 11.8,
+      "price": 25.74,
+      "market_cap": 10314738688,
       "catalyst": ""
     }
   ],
@@ -110,24 +110,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-one-stock-retirees-never-203748317.html"
+      "text": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/retirees-thought-three-index-funds-151637834.html"
     },
     {
-      "text": "Is $75 Trillion In Stocks Too Much?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/75-trillion-stocks-too-much-181831437.html"
+      "text": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here\u2019s What Gold Did That Year.",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/2022-broke-rule-bonds-protect-150058046.html"
     },
     {
-      "text": "Zoom +645%, Peloton +531%, GameStop +1,745%: 5 Stocks That Could Be The Next Fad",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zoom-645-peloton-531-gamestop-181356193.html"
+      "text": "Jim Cramer Says There\u2019s One Type of Stock He Won\u2019t Recommend While the Fed Is Raising Rates",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-one-type-144712035.html"
     },
     {
-      "text": "Leaving Your Kids A $3.6 Million IRA? Up To $1.3 Million Goes To Tax",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/leaving-kids-3-6-million-181039217.html"
+      "text": "Pre-Markets Up Amid Plethora of Economic Data",
+      "url": "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html"
     },
     {
-      "text": "Why Own Stocks When T-Bills Pay 4.3%?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-own-stocks-t-bills-180523233.html"
+      "text": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-142641334.html"
     }
   ]
 }
