@@ -1,6 +1,6 @@
 {
-  "date": "Thu, Dec 17, 2026",
-  "generated_at": "2026-12-17T12:51:02.710583-05:00",
+  "date": "Fri, Dec 18, 2026",
+  "generated_at": "2026-12-18T12:36:36.996522-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,73 +36,38 @@
   },
   "gappers": [
     {
-      "symbol": "AGLT",
-      "gap_pct": 22.4,
-      "price": 12.58,
-      "market_cap": 3045490688,
+      "symbol": "LEGN",
+      "gap_pct": 14.8,
+      "price": 20.75,
+      "market_cap": 4024857344,
       "catalyst": ""
     },
     {
-      "symbol": "MRNA",
-      "gap_pct": 21.2,
-      "price": 267.68,
-      "market_cap": 108306907136,
-      "catalyst": ""
-    },
-    {
-      "symbol": "KMX",
-      "gap_pct": 15.2,
-      "price": 56.92,
-      "market_cap": 8079384064,
-      "catalyst": ""
-    },
-    {
-      "symbol": "BMNR",
-      "gap_pct": 14.9,
-      "price": 12.24,
-      "market_cap": 7670892544,
-      "catalyst": ""
-    },
-    {
-      "symbol": "ALAB",
-      "gap_pct": 13.9,
-      "price": 236.32,
-      "market_cap": 41304502272,
-      "catalyst": ""
-    },
-    {
-      "symbol": "SITM",
-      "gap_pct": 13.5,
-      "price": 176.19,
-      "market_cap": 15967958016,
-      "catalyst": ""
-    },
-    {
-      "symbol": "CRDO",
-      "gap_pct": 13.0,
-      "price": 104.65,
-      "market_cap": 19788134400,
-      "catalyst": ""
-    },
-    {
-      "symbol": "PENG",
+      "symbol": "QNT",
       "gap_pct": 12.3,
-      "price": 42.6,
-      "market_cap": 2582268672,
+      "price": 65.42,
+      "market_cap": 17525639168,
       "catalyst": ""
     },
     {
-      "symbol": "ARM",
-      "gap_pct": 11.8,
-      "price": 191.02,
-      "market_cap": 204391399424,
+      "symbol": "RGTI",
+      "gap_pct": 12.3,
+      "price": 12.63,
+      "market_cap": 4331063296,
       "catalyst": ""
     },
     {
-      "symbol": "ASTS",
+      "symbol": "BB",
       "gap_pct": 11.8,
-      "price": 25.74,
-      "market_cap": 10314738688,
+      "price": 13.09,
+      "market_cap": 7683958784,
+      "catalyst": ""
+    },
+    {
+      "symbol": "DAN",
+      "gap_pct": 10.1,
+      "price": 20.65,
+      "market_cap": 2013932800,
       "catalyst": ""
     }
   ],
@@ -110,24 +75,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/retirees-thought-three-index-funds-151637834.html"
+      "text": "S&P 500 Today: What Investors Need to Know at the Stock Market\u2019s Open",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-150952437.html"
     },
     {
-      "text": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here\u2019s What Gold Did That Year.",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/2022-broke-rule-bonds-protect-150058046.html"
+      "text": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150807900.html"
     },
     {
-      "text": "Jim Cramer Says There\u2019s One Type of Stock He Won\u2019t Recommend While the Fed Is Raising Rates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-one-type-144712035.html"
+      "text": "Glancing Back at a Busy Week of Market Data",
+      "url": "https://finance.yahoo.com/markets/articles/glancing-back-busy-week-market-142500654.html"
     },
     {
-      "text": "Pre-Markets Up Amid Plethora of Economic Data",
-      "url": "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html"
+      "text": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html"
     },
     {
-      "text": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-142641334.html"
+      "text": "Recession Followed 5 Times: S&P 500 After Global Hikes",
+      "url": "https://finance.yahoo.com/economy/articles/recession-followed-5-times-p-133846523.html"
     }
   ]
 }
