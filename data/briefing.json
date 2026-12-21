@@ -1,6 +1,6 @@
 {
-  "date": "Fri, Dec 18, 2026",
-  "generated_at": "2026-12-18T12:36:36.996522-05:00",
+  "date": "Mon, Dec 21, 2026",
+  "generated_at": "2026-12-21T15:58:36.563714-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,38 +36,45 @@
   },
   "gappers": [
     {
-      "symbol": "LEGN",
-      "gap_pct": 14.8,
-      "price": 20.75,
-      "market_cap": 4024857344,
+      "symbol": "AGLT",
+      "gap_pct": 19.6,
+      "price": 16.14,
+      "market_cap": 3907306752,
       "catalyst": ""
     },
     {
-      "symbol": "QNT",
-      "gap_pct": 12.3,
-      "price": 65.42,
-      "market_cap": 17525639168,
+      "symbol": "ASTS",
+      "gap_pct": 16.2,
+      "price": 32.67,
+      "market_cap": 13091782656,
       "catalyst": ""
     },
     {
-      "symbol": "RGTI",
-      "gap_pct": 12.3,
-      "price": 12.63,
-      "market_cap": 4331063296,
+      "symbol": "LYNX",
+      "gap_pct": 14.9,
+      "price": 17.38,
+      "market_cap": 2015200256,
       "catalyst": ""
     },
     {
-      "symbol": "BB",
-      "gap_pct": 11.8,
-      "price": 13.09,
-      "market_cap": 7683958784,
+      "symbol": "HAWK",
+      "gap_pct": 13.4,
+      "price": 23.14,
+      "market_cap": 2298202880,
       "catalyst": ""
     },
     {
-      "symbol": "DAN",
-      "gap_pct": 10.1,
-      "price": 20.65,
-      "market_cap": 2013932800,
+      "symbol": "ONDS",
+      "gap_pct": 10.6,
+      "price": 5.17,
+      "market_cap": 3096001792,
+      "catalyst": ""
+    },
+    {
+      "symbol": "RIVN",
+      "gap_pct": 10.4,
+      "price": 13.88,
+      "market_cap": 20533499904,
       "catalyst": ""
     }
   ],
@@ -75,24 +82,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "S&P 500 Today: What Investors Need to Know at the Stock Market\u2019s Open",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-150952437.html"
+      "text": "Anthropic, Inflation And Santa: 3 Things To Watch",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-inflation-santa-3-things-203004668.html"
     },
     {
-      "text": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150807900.html"
+      "text": "Can Fed Hikes Stop Amazon's AI Build-Out?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-hikes-stop-amazons-ai-203004195.html"
     },
     {
-      "text": "Glancing Back at a Busy Week of Market Data",
-      "url": "https://finance.yahoo.com/markets/articles/glancing-back-busy-week-market-142500654.html"
+      "text": "A Services Economy Didn't Spare The S&P 500",
+      "url": "https://finance.yahoo.com/economy/articles/services-economy-didnt-spare-p-201016748.html"
     },
     {
-      "text": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html"
+      "text": "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
+      "url": "https://finance.yahoo.com/markets/options/articles/jepis-lean-20-000-income-201016467.html"
     },
     {
-      "text": "Recession Followed 5 Times: S&P 500 After Global Hikes",
-      "url": "https://finance.yahoo.com/economy/articles/recession-followed-5-times-p-133846523.html"
+      "text": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/voo-vs-spy-one-pulled-200214896.html"
     }
   ]
 }
