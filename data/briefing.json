@@ -1,6 +1,6 @@
 {
-  "date": "Mon, Dec 21, 2026",
-  "generated_at": "2026-12-21T15:58:36.563714-05:00",
+  "date": "Tue, Dec 22, 2026",
+  "generated_at": "2026-12-22T14:04:02.890291-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,45 +36,10 @@
   },
   "gappers": [
     {
-      "symbol": "AGLT",
-      "gap_pct": 19.6,
-      "price": 16.14,
-      "market_cap": 3907306752,
-      "catalyst": ""
-    },
-    {
-      "symbol": "ASTS",
-      "gap_pct": 16.2,
-      "price": 32.67,
-      "market_cap": 13091782656,
-      "catalyst": ""
-    },
-    {
-      "symbol": "LYNX",
-      "gap_pct": 14.9,
-      "price": 17.38,
-      "market_cap": 2015200256,
-      "catalyst": ""
-    },
-    {
-      "symbol": "HAWK",
-      "gap_pct": 13.4,
-      "price": 23.14,
-      "market_cap": 2298202880,
-      "catalyst": ""
-    },
-    {
-      "symbol": "ONDS",
-      "gap_pct": 10.6,
-      "price": 5.17,
-      "market_cap": 3096001792,
-      "catalyst": ""
-    },
-    {
-      "symbol": "RIVN",
-      "gap_pct": 10.4,
-      "price": 13.88,
-      "market_cap": 20533499904,
+      "symbol": "MP",
+      "gap_pct": 16.4,
+      "price": 41.72,
+      "market_cap": 7437624832,
       "catalyst": ""
     }
   ],
@@ -82,24 +47,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "Anthropic, Inflation And Santa: 3 Things To Watch",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-inflation-santa-3-things-203004668.html"
+      "text": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/often-bitcoin-outperformed-p-500-170714893.html"
     },
     {
-      "text": "Can Fed Hikes Stop Amazon's AI Build-Out?",
-      "url": "https://finance.yahoo.com/economy/policy/articles/fed-hikes-stop-amazons-ai-203004195.html"
+      "text": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/retirees-put-1-000-walmart-151749687.html"
     },
     {
-      "text": "A Services Economy Didn't Spare The S&P 500",
-      "url": "https://finance.yahoo.com/economy/articles/services-economy-didnt-spare-p-201016748.html"
+      "text": "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143425963.html"
     },
     {
-      "text": "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
-      "url": "https://finance.yahoo.com/markets/options/articles/jepis-lean-20-000-income-201016467.html"
+      "text": "Pre-Markets Mixed on Chips Passage, Ahead of Consumer Report",
+      "url": "https://finance.yahoo.com/technology/ai/articles/pre-markets-mixed-chips-passage-143200025.html"
     },
     {
-      "text": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/voo-vs-spy-one-pulled-200214896.html"
+      "text": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-142655978.html"
     }
   ]
 }
