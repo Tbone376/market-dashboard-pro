@@ -1,6 +1,6 @@
 {
-  "date": "Tue, Dec 22, 2026",
-  "generated_at": "2026-12-22T14:04:02.890291-05:00",
+  "date": "Wed, Dec 23, 2026",
+  "generated_at": "2026-12-23T13:54:14.996508-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,10 +36,31 @@
   },
   "gappers": [
     {
-      "symbol": "MP",
-      "gap_pct": 16.4,
-      "price": 41.72,
-      "market_cap": 7437624832,
+      "symbol": "USAR",
+      "gap_pct": 20.0,
+      "price": 6.7,
+      "market_cap": 2512766976,
+      "catalyst": ""
+    },
+    {
+      "symbol": "ALM",
+      "gap_pct": 13.6,
+      "price": 9.49,
+      "market_cap": 2709611264,
+      "catalyst": ""
+    },
+    {
+      "symbol": "SA",
+      "gap_pct": 12.4,
+      "price": 24.19,
+      "market_cap": 2614451712,
+      "catalyst": ""
+    },
+    {
+      "symbol": "ANT",
+      "gap_pct": 10.2,
+      "price": 151.95,
+      "market_cap": 2031062745088,
       "catalyst": ""
     }
   ],
@@ -47,24 +68,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/often-bitcoin-outperformed-p-500-170714893.html"
+      "text": "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years",
+      "url": "https://finance.yahoo.com/news/paint-company-turned-1-000-174752203.html"
     },
     {
-      "text": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/retirees-put-1-000-walmart-151749687.html"
+      "text": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/best-etf-retirees-own-too-163345072.html"
     },
     {
-      "text": "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143425963.html"
+      "text": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+      "url": "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-150742088.html"
     },
     {
-      "text": "Pre-Markets Mixed on Chips Passage, Ahead of Consumer Report",
-      "url": "https://finance.yahoo.com/technology/ai/articles/pre-markets-mixed-chips-passage-143200025.html"
+      "text": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-145922837.html"
     },
     {
-      "text": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-142655978.html"
+      "text": "Big Morning for Economic Data, Pre-Markets Mixed",
+      "url": "https://finance.yahoo.com/economy/articles/big-morning-economic-data-pre-144300633.html"
     }
   ]
 }
