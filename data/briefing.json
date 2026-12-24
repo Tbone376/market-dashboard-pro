@@ -1,6 +1,6 @@
 {
-  "date": "Wed, Dec 23, 2026",
-  "generated_at": "2026-12-23T13:54:14.996508-05:00",
+  "date": "Thu, Dec 24, 2026",
+  "generated_at": "2026-12-24T13:36:04.134234-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,31 +36,31 @@
   },
   "gappers": [
     {
-      "symbol": "USAR",
-      "gap_pct": 20.0,
-      "price": 6.7,
-      "market_cap": 2512766976,
+      "symbol": "AGLT",
+      "gap_pct": 22.8,
+      "price": 17.86,
+      "market_cap": 4323725312,
       "catalyst": ""
     },
     {
-      "symbol": "ALM",
-      "gap_pct": 13.6,
-      "price": 9.49,
-      "market_cap": 2709611264,
+      "symbol": "MAAS",
+      "gap_pct": 18.9,
+      "price": 24.3,
+      "market_cap": 10744866816,
       "catalyst": ""
     },
     {
-      "symbol": "SA",
-      "gap_pct": 12.4,
-      "price": 24.19,
-      "market_cap": 2614451712,
-      "catalyst": ""
-    },
-    {
-      "symbol": "ANT",
+      "symbol": "LYCA",
       "gap_pct": 10.2,
-      "price": 151.95,
-      "market_cap": 2031062745088,
+      "price": 46.81,
+      "market_cap": 2701111808,
+      "catalyst": ""
+    },
+    {
+      "symbol": "ONDS",
+      "gap_pct": 10.0,
+      "price": 5.17,
+      "market_cap": 3093010432,
       "catalyst": ""
     }
   ],
@@ -68,24 +68,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years",
-      "url": "https://finance.yahoo.com/news/paint-company-turned-1-000-174752203.html"
+      "text": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/halliburton-stock-7-days-row-171325557.html"
     },
     {
-      "text": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/best-etf-retirees-own-too-163345072.html"
+      "text": "When Do I Have to Start Taking IRA Withdrawals?",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/start-taking-ira-withdrawals-165524642.html"
     },
     {
-      "text": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
-      "url": "https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-150742088.html"
+      "text": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/down-2026-dividend-king-setup-154433156.html"
     },
     {
-      "text": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-145922837.html"
+      "text": "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That\u2019s After a 30% Drop in Seven Weeks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/every-1-000-put-williams-143811322.html"
     },
     {
-      "text": "Big Morning for Economic Data, Pre-Markets Mixed",
-      "url": "https://finance.yahoo.com/economy/articles/big-morning-economic-data-pre-144300633.html"
+      "text": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-holiday-shortened-141511313.html"
     }
   ]
 }
