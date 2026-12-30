@@ -1,6 +1,6 @@
 {
-  "date": "Tue, Dec 29, 2026",
-  "generated_at": "2026-12-29T14:49:32.345057-05:00",
+  "date": "Wed, Dec 30, 2026",
+  "generated_at": "2026-12-30T14:19:46.681161-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -34,29 +34,51 @@
       "prev_close": 0
     }
   },
-  "gappers": [],
+  "gappers": [
+    {
+      "symbol": "RGC",
+      "gap_pct": 15.7,
+      "price": 5.31,
+      "market_cap": 2633146112,
+      "catalyst": ""
+    },
+    {
+      "symbol": "AVPT",
+      "gap_pct": 14.0,
+      "price": 22.14,
+      "market_cap": 4652148224,
+      "catalyst": ""
+    },
+    {
+      "symbol": "BB",
+      "gap_pct": 11.5,
+      "price": 14.44,
+      "market_cap": 8433278464,
+      "catalyst": ""
+    }
+  ],
   "earnings": [],
   "econ_events": [],
   "headlines": [
     {
-      "text": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/long-comeback-1-000-harley-192818049.html"
+      "text": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html"
     },
     {
-      "text": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-turned-1-000-more-184702793.html"
+      "text": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-20-billion-backlog-worst-180207197.html"
     },
     {
-      "text": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/southwest-airlines-gone-nowhere-decade-183720653.html"
+      "text": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/4-p-500-consumer-staples-165649226.html"
     },
     {
-      "text": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elliott-wanted-break-phillips-66-164227608.html"
+      "text": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here\u2019s What $5,000 Invested 10 Years Ago Is Worth Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-second-highest-yielding-dividend-163042776.html"
     },
     {
-      "text": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
-      "url": "https://finance.yahoo.com/healthcare/articles/mercks-cancer-drug-loses-patent-163506369.html"
+      "text": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes \u2013 Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-santa-rally-160808223.html"
     }
   ]
 }
