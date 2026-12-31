@@ -1,6 +1,6 @@
 {
-  "date": "Wed, Dec 30, 2026",
-  "generated_at": "2026-12-30T14:19:46.681161-05:00",
+  "date": "Thu, Dec 31, 2026",
+  "generated_at": "2026-12-31T14:43:32.411748-05:00",
   "sentiment": "BULLISH",
   "futures": {
     "ES": {
@@ -36,24 +36,24 @@
   },
   "gappers": [
     {
-      "symbol": "RGC",
-      "gap_pct": 15.7,
-      "price": 5.31,
-      "market_cap": 2633146112,
+      "symbol": "TGB",
+      "gap_pct": 24.5,
+      "price": 7.21,
+      "market_cap": 2644452608,
       "catalyst": ""
     },
     {
-      "symbol": "AVPT",
-      "gap_pct": 14.0,
-      "price": 22.14,
-      "market_cap": 4652148224,
+      "symbol": "HBM",
+      "gap_pct": 12.2,
+      "price": 20.29,
+      "market_cap": 9009599488,
       "catalyst": ""
     },
     {
-      "symbol": "BB",
-      "gap_pct": 11.5,
-      "price": 14.44,
-      "market_cap": 8433278464,
+      "symbol": "FCX",
+      "gap_pct": 12.2,
+      "price": 56.12,
+      "market_cap": 80535789568,
       "catalyst": ""
     }
   ],
@@ -61,24 +61,24 @@
   "econ_events": [],
   "headlines": [
     {
-      "text": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/10-treasury-yield-above-5-181739881.html"
+      "text": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html"
     },
     {
-      "text": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-20-billion-backlog-worst-180207197.html"
+      "text": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html"
     },
     {
-      "text": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/4-p-500-consumer-staples-165649226.html"
+      "text": "This Boring Dollar Fund Beat the S&P 500 in 2026",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/boring-dollar-fund-beat-p-180224454.html"
     },
     {
-      "text": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here\u2019s What $5,000 Invested 10 Years Ago Is Worth Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-second-highest-yielding-dividend-163042776.html"
+      "text": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fed-now-lists-ai-spending-173207448.html"
     },
     {
-      "text": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes \u2013 Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-santa-rally-160808223.html"
+      "text": "Bitcoin (BTC-USD) Today: What the Cryptocurrency\u2019s Latest Rally Tells Investors They Should Watch Next",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cryptocurrency-151424784.html"
     }
   ]
 }
