@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:59:47Z",
+  "generated_at": "2027-01-01T20:14:22Z",
   "futures": [
     {
       "sym": "ES1!",
@@ -285,17 +285,17 @@
     },
     {
       "sym": "^NSEI",
-      "price": 25275.5,
-      "d1": -0.14,
-      "w1": -0.02,
-      "hi52": -4.16,
+      "price": 25309.9004,
+      "d1": 0.92,
+      "w1": -0.85,
+      "hi52": -4.03,
       "ytd": 0.0,
       "spark": [
+        -0.96,
         0.44,
         -0.46,
         -0.78,
-        0.92,
-        -0.14
+        0.92
       ],
       "ema_uptrend": false
     },
@@ -2763,17 +2763,17 @@
   "crypto": [
     {
       "sym": "BTC",
-      "price": 48894.5508,
-      "d1": -0.87,
-      "w1": -0.7,
-      "hi52": -50.04,
+      "price": 48997.3516,
+      "d1": -0.66,
+      "w1": -0.49,
+      "hi52": -49.93,
       "ytd": 0.0,
       "spark": [
         -0.55,
         -1.9,
         3.97,
         -1.23,
-        -0.87
+        -0.66
       ],
       "ema_uptrend": false,
       "id": "bitcoin",
@@ -2781,17 +2781,17 @@
     },
     {
       "sym": "ETH",
-      "price": 1605.42,
-      "d1": 0.49,
-      "w1": 1.77,
-      "hi52": -52.75,
+      "price": 1609.22,
+      "d1": 0.73,
+      "w1": 2.01,
+      "hi52": -52.64,
       "ytd": 0.0,
       "spark": [
         -0.3,
         -2.33,
         3.8,
         0.19,
-        0.49
+        0.73
       ],
       "ema_uptrend": true,
       "id": "ethereum",
@@ -2799,17 +2799,17 @@
     },
     {
       "sym": "SOL",
-      "price": 60.35,
-      "d1": 0.98,
-      "w1": 1.01,
-      "hi52": -59.28,
+      "price": 60.64,
+      "d1": 1.47,
+      "w1": 1.49,
+      "hi52": -59.09,
       "ytd": 0.0,
       "spark": [
         0.45,
         -1.22,
         1.83,
         -1.0,
-        0.98
+        1.47
       ],
       "ema_uptrend": false,
       "id": "solana",
@@ -2817,17 +2817,17 @@
     },
     {
       "sym": "XRP",
-      "price": 0.7431,
-      "d1": 0.54,
-      "w1": -5.85,
-      "hi52": -69.17,
+      "price": 0.7492,
+      "d1": 1.37,
+      "w1": -5.08,
+      "hi52": -68.92,
       "ytd": 0.0,
       "spark": [
         -2.16,
         -2.95,
         0.99,
         -2.35,
-        0.54
+        1.37
       ],
       "ema_uptrend": false,
       "id": "ripple",
@@ -9562,20 +9562,20 @@
   },
   "breadth": {
     "fear_greed": {
-      "score": 40.9,
+      "score": 40.7,
       "rating": "Fear"
     },
     "naaim": null,
     "advance_decline": {
-      "advancers": 55,
-      "decliners": 448
+      "advancers": 59,
+      "decliners": 442
     },
     "new_high_low": {
-      "new_highs": 9,
+      "new_highs": 8,
       "new_lows": 12
     },
-    "pct_above_sma20": 38.6,
-    "pct_above_sma50": 37.2,
-    "pct_above_sma200": 52.8
+    "pct_above_sma20": 39.6,
+    "pct_above_sma50": 37.6,
+    "pct_above_sma200": 52.6
   }
 }
